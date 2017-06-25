@@ -1,7 +1,7 @@
 <html>
 
 <head>
-    <title><h1>Welcome to the PlanetCon wiki<h1></title>
+    <title><h1><img src="https://github.com/dftec-es/planetcon/blob/master/res/drawable-mdpi/ic_launcher.png"> Welcome to PlanetCon wiki<h1></title>
 </head>
 
 <body>
